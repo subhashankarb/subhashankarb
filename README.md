@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.gif" alt="Retro Game Cover" width="100%" />
+<img src="./game_retro.gif" alt="Retro Game Cover" width="100%" />
 
 <h1>🕹️ SUBHASHANKAR BEHERA</h1>
 
@@ -25,12 +25,12 @@
 
 ## 🗺️ CAMPAIGN LOG
 
-* ⚔️ **CODEKART PVT LTD** — *Full Stack Software Developer* `(06/2024 – Present)`
-  * Architected end-to-end mobile, web, backend, and AWS CI/CD systems, including **GuardX** (real-time apartment & resident management).
-  * Delivered scalable production apps with React Native, Flutter, Node.js, Prisma, and Docker alongside **LLM & voice AI systems**.
+- ⚔️ **CODEKART PVT LTD** — *Full Stack Software Developer* `(06/2024 – Present)`
+  - Architected end-to-end mobile, web, backend, and AWS CI/CD systems, including **GuardX** (real-time apartment & resident management).
+  - Delivered scalable production apps with React Native, Flutter, Node.js, Prisma, and Docker alongside **LLM & voice AI systems**.
 
-* 🛡️ **EDEVLOP SERVICES PVT LTD** — *Software Developer Intern (Node.js)* `(02/2024 – 05/2024)`
-  * Led Node.js server architecture and deployment workflows; mentored developers in TypeScript, Prisma, Docker, Firebase, and MySQL.
+- 🛡️ **EDEVLOP SERVICES PVT LTD** — *Software Developer Intern (Node.js)* `(02/2024 – 05/2024)`
+  - Led Node.js server architecture and deployment workflows; mentored developers in TypeScript, Prisma, Docker, Firebase, and MySQL.
 
 ---
 
